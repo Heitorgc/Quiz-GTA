@@ -38,24 +38,24 @@ public class Main {
 
         // Questão 3
         Questao q3 = new Questao();
-        q3.pergunta = "3. Qual destes personagens é um dos protagonistas de GTA V?";
-        q3.opcaoA = "A) Franklin Clinton";
-        q3.opcaoB = "B) Niko Bellic";
-        q3.opcaoC = "C) Tommy Vercetti";
-        q3.opcaoD = "D) Carl Johnson";
-        q3.opcaoE = "E) Claude";
-        q3.correta = "A";
+        q3.pergunta = "3. Em qual ano o primeiro Grand Theft Auto foi lançado?";
+        q3.opcaoA = "A) 1999";
+        q3.opcaoB = "B) 1995";
+        q3.opcaoC = "C) 2001";
+        q3.opcaoD = "D) 1994";
+        q3.opcaoE = "E) 1997";
+        q3.correta = "E";
         questoes.add(q3);
 
         // Questão 4 - GTA VI
         Questao q4 = new Questao();
-        q4.pergunta = "4. Em qual estado fictício se passa GTA VI?";
-        q4.opcaoA = "A) San Andreas";
-        q4.opcaoB = "B) Liberty";
-        q4.opcaoC = "C) Leonida";
-        q4.opcaoD = "D) Alderney";
-        q4.opcaoE = "E) North Yankton";
-        q4.correta = "C";
+        q4.pergunta = "4. Qual era o nome original de GTA antes de virar Grand Theft Auto?";
+        q4.opcaoA = "A) Police Vs Thieves";
+        q4.opcaoB = "B) Race 'n' Chase";
+        q4.opcaoC = "C) Dash and Chase";
+        q4.opcaoD = "D) Street Hustle";
+        q4.opcaoE = "E) Grand Auto";
+        q4.correta = "B";
         questoes.add(q4);
 
         // Questão 5
@@ -71,46 +71,46 @@ public class Main {
 
         // Questão 6
         Questao q6 = new Questao();
-        q6.pergunta = "6. Qual é o nome do bairro onde CJ mora no início de GTA San Andreas?";
-        q6.opcaoA = "A) Vice Point";
-        q6.opcaoB = "B) Starfish Island";
-        q6.opcaoC = "C) Broker";
-        q6.opcaoD = "D) Ganton";
+        q6.pergunta = "6. Em qual cidade fictícia se passa a história principal de GTA V?";
+        q6.opcaoA = "A) Vice City";
+        q6.opcaoB = "B) Liberty City";
+        q6.opcaoC = "C) Los Santos";
+        q6.opcaoD = "D) Las Venturas";
         q6.opcaoE = "E) Downtown";
-        q6.correta = "D";
+        q6.correta = "C";
         questoes.add(q6);
 
         // Questão 7
         Questao q7 = new Questao();
-        q7.pergunta = "7. Qual personagem é um dos protagonistas de GTA V?";
-        q7.opcaoA = "A) Sweet";
-        q7.opcaoB = "B) Roman Bellic";
-        q7.opcaoC = "C) Michael De Santa";
-        q7.opcaoD = "D) Ryder";
-        q7.opcaoE = "E) Woozie";
-        q7.correta = "C";
+        q7.pergunta = "7. Quais são os três protagonistas jogáveis de GTA V?";
+        q7.opcaoA = "A) Tommy, Lance e Sonny";
+        q7.opcaoB = "B) Niko, Roman e Johnny";
+        q7.opcaoC = "C) Cesar, Lamar e Claude";
+        q7.opcaoD = "D) Michael, Franklin e Trevor";
+        q7.opcaoE = "E) CJ, Sweet e Big Smoke";
+        q7.correta = "D";
         questoes.add(q7);
 
         // Questão 8
         Questao q8 = new Questao();
-        q8.pergunta = "8. Em qual cidade se passa GTA IV?";
-        q8.opcaoA = "A) Los Santos";
-        q8.opcaoB = "B) Vice City";
-        q8.opcaoC = "C) San Fierro";
-        q8.opcaoD = "D) Las Venturas";
-        q8.opcaoE = "E) Liberty City";
-        q8.correta = "E";
+        q8.pergunta = "8. Em qual cidade real a fictícia Vice City foi inspirada?";
+        q8.opcaoA = "A) Miami";
+        q8.opcaoB = "B) Los Angeles";
+        q8.opcaoC = "C) Chicago";
+        q8.opcaoD = "D) Las Vegas";
+        q8.opcaoE = "E) Nova York";
+        q8.correta = "A";
         questoes.add(q8);
 
         // Questão 9
         Questao q9 = new Questao();
-        q9.pergunta = "9. Qual personagem de GTA V é conhecido por seu comportamento explosivo?";
-        q9.opcaoA = "A) Franklin";
-        q9.opcaoB = "B) Trevor";
-        q9.opcaoC = "C) Michael";
-        q9.opcaoD = "D) Lamar";
-        q9.opcaoE = "E) Lester";
-        q9.correta = "B";
+        q9.pergunta = "9. Qual o máximo de estrelas já foi possível alcançar em toda franquia GTA?";
+        q9.opcaoA = "A) 7";
+        q9.opcaoB = "B) 5";
+        q9.opcaoC = "C) 6";
+        q9.opcaoD = "D) 4";
+        q9.opcaoE = "E) 8";
+        q9.correta = "C";
         questoes.add(q9);
 
         // Questão 10
@@ -126,24 +126,24 @@ public class Main {
 
         // Questão 11
         Questao q11 = new Questao();
-        q11.pergunta = "11. Qual é o protagonista de GTA Vice City?";
-        q11.opcaoA = "A) Tommy Vercetti";
-        q11.opcaoB = "B) Carl Johnson";
-        q11.opcaoC = "C) Niko Bellic";
-        q11.opcaoD = "D) Michael De Santa";
-        q11.opcaoE = "E) Claude";
+        q11.pergunta = "11. Qual é o nome do cachorro da raça Rottweiler que acompanha Franklin em GTA V?";
+        q11.opcaoA = "A) Chop";
+        q11.opcaoB = "B) Rex";
+        q11.opcaoC = "C) Spike";
+        q11.opcaoD = "D) Buster";
+        q11.opcaoE = "E) Ruffs";
         q11.correta = "A";
         questoes.add(q11);
 
         // Questão 12
         Questao q12 = new Questao();
-        q12.pergunta = "12. Qual é o nome do filho de Michael em GTA V?";
-        q12.opcaoA = "A) Franklin";
-        q12.opcaoB = "B) Jimmy";
-        q12.opcaoC = "C) Lamar";
-        q12.opcaoD = "D) Dave";
-        q12.opcaoE = "E) Trevor";
-        q12.correta = "B";
+        q12.pergunta = "12. QQual empresa é responsável pela publicação da franquia Grand Theft Auto?";
+        q12.opcaoA = "A) Ubisoft";
+        q12.opcaoB = "B) Electronic Arts (EA)";
+        q12.opcaoC = "C) Activision";
+        q12.opcaoD = "D) Rockstar Games";
+        q12.opcaoE = "E) Team Cherry";
+        q12.correta = "D";
         questoes.add(q12);
 
         // Questão 13 - GTA VI
@@ -151,32 +151,32 @@ public class Main {
         q13.pergunta = "13. Qual é o nome da protagonista feminina de GTA VI?";
         q13.opcaoA = "A) Amanda";
         q13.opcaoB = "B) Catalina";
-        q13.opcaoC = "C) Lucia Caminos";
+        q13.opcaoC = "C) Mercedes";
         q13.opcaoD = "D) Ashley";
-        q13.opcaoE = "E) Mercedes";
-        q13.correta = "C";
+        q13.opcaoE = "E) Lucia";
+        q13.correta = "E";
         questoes.add(q13);
 
         // Questão 14
         Questao q14 = new Questao();
-        q14.pergunta = "14. Qual é o nome do cachorro de Franklin em GTA V?";
-        q14.opcaoA = "A) Chop";
-        q14.opcaoB = "B) Bullet";
-        q14.opcaoC = "C) Rex";
-        q14.opcaoD = "D) Buddy";
-        q14.opcaoE = "E) Max";
-        q14.correta = "A";
+        q14.pergunta = "Quais organizações podem participar das perseguições policiais em GTA V?";
+        q14.opcaoA = "A) FBI";
+        q14.opcaoB = "B) LSPD";
+        q14.opcaoC = "C) NOOSE";
+        q14.opcaoD = "D) Todas as alternativas anteriores";
+        q14.opcaoE = "E) Nenhuma das alternativas";
+        q14.correta = "D";
         questoes.add(q14);
 
         // Questão 15
         Questao q15 = new Questao();
-        q15.pergunta = "15. Qual é o nome do protagonista de GTA III?";
-        q15.opcaoA = "A) Tommy";
-        q15.opcaoB = "B) Niko";
-        q15.opcaoC = "C) CJ";
-        q15.opcaoD = "D) Claude";
-        q15.opcaoE = "E) Trevor";
-        q15.correta = "D";
+        q15.pergunta = "15. Qual é a famosa frase que aparece na tela quando o personagem morre em GTA V?";
+        q15.opcaoA = "A) Busted (Preso)";
+        q15.opcaoB = "B) Wasted (Se fodeu)";
+        q15.opcaoC = "C) Failed (Falhou)";
+        q15.opcaoD = "D) Game Over (Fim de jogo)";
+        q15.opcaoE = "E) Arrested (Detido)";
+        q15.correta = "B";
         questoes.add(q15);
 
         // Início do quiz
